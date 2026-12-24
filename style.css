@@ -1,0 +1,233 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+@font-face {
+  font-family: Poppins;
+  src: url("./Poppins.ttf");
+}
+body {
+  font-family: "Poppins";
+}
+
+.box-end .box-end1 {
+  display: flex;
+  flex-direction: column;
+}
+
+body {
+  font-family: "Times New Roman", Times, serif;
+}
+
+.logo {
+  display: flex;
+  width: 100%;
+  padding: 20px 0 20px 0;
+  background-color: #4a5568;
+  align-items: center;
+  justify-content: space-around;
+  box-shadow: 0 3px 5px black;
+}
+.logo .logo1 {
+  font-size: 21px;
+  font-weight: 300;
+}
+.logo .logo1 a {
+  text-decoration: none;
+  color: white;
+}
+.logo .logo1 span {
+  color: #d4a017;
+}
+.logo .info1 {
+  word-spacing: 5px;
+}
+.logo .info1 a {
+  text-decoration: none;
+  color: white;
+  transition: all 0.3s;
+}
+.logo .info1 a:hover {
+  color: #d4a017;
+  letter-spacing: 0.5px;
+}
+.logo .info2 button {
+  border: 1px solid #a5832c;
+  border-radius: 10px;
+  width: 170px;
+  padding: 15px 0 15px 0;
+  text-align: center;
+  text-transform: capitalize;
+  letter-spacing: 0.5px;
+  transition: all 0.3s;
+  background: #d4a017;
+  color: white;
+  cursor: pointer;
+}
+.logo .info2 button:hover {
+  background-color: #a5832c;
+  text-transform: capitalize;
+  letter-spacing: 0.5px;
+  transition: all 0.3s;
+}
+.logo .info2 button a {
+  text-decoration: none;
+}
+
+.block1 {
+  background: #4a5568;
+  width: 55%;
+  margin-top: 2px;
+  padding-bottom: 50px;
+}
+.block1 .box1 {
+  padding: 50px;
+  color: white;
+  line-height: 25px;
+}
+.block1 .box1 .item1 {
+  display: flex;
+  border: 1px solid #d4a017;
+  background-color: #a5832c;
+  border-radius: 20px;
+  width: 300px;
+  height: 30px;
+}
+.block1 .item-box {
+  display: flex;
+  gap: 50px;
+}
+.block1 .item-box .button1 {
+  border: 1px solid transparent;
+  border-radius: 10px;
+  width: 170px;
+  padding: 15px 0 15px 0;
+  text-align: center;
+  text-transform: capitalize;
+  letter-spacing: 0.5px;
+  transition: all 0.3s;
+  background-color: #a5832c;
+  cursor: pointer;
+}
+.block1 .item-box .button1:hover {
+  background-color: #e4c77d;
+  box-shadow: 0 3px 8px #ffe7ab;
+}
+.block1 .item-box .button1 a {
+  text-decoration: none;
+  color: black;
+}
+.block1 .item-box .button2 {
+  border: 1px solid transparent;
+  border-radius: 10px;
+  width: 170px;
+  padding: 15px 0 15px 0;
+  text-align: center;
+  text-transform: capitalize;
+  letter-spacing: 0.5px;
+  transition: all 0.3s;
+  border: 2px solid gray;
+  cursor: pointer;
+  background: #4a5568;
+}
+.block1 .item-box .button2:hover {
+  border: 2px solid #d4a017;
+  background-color: #e1d6bb;
+}
+.block1 .item-box .button2:hover a {
+  color: #a5832c;
+}
+.block1 .item-box .button2 a {
+  text-decoration: none;
+  color: white;
+}
+
+.item-2 {
+  font-size: 65px;
+  font-weight: bolder;
+  line-height: 50px;
+  letter-spacing: 2px;
+}
+.item-2 span {
+  color: #d4a017;
+}
+
+.item-3 {
+  display: flex;
+  flex-direction: column;
+  margin-top: 30px;
+  margin-bottom: 30px;
+  font-size: 20px;
+  line-height: 30px;
+  color: lightslategray;
+}
+
+.box-end {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+.box-end .box-end1 {
+  font-size: 22px;
+  line-height: 35px;
+}
+.box-end .text {
+  font-weight: 900;
+  font-size: 30px;
+}
+
+.title {
+  margin-top: 50px;
+  text-align: center;
+  line-height: 55px;
+  padding-bottom: 50px;
+}
+.title .span1 {
+  display: flex;
+  border: 1px solid;
+  border-radius: 17px;
+  width: 150px;
+  background-color: #e4c77d;
+  color: #d4a017;
+  font-size: 13px;
+  text-align: center;
+  justify-content: center;
+  transform: translateX(500%);
+}
+.title .span1 .span2 {
+  text-align: center;
+}
+.title .h2 {
+  font-size: 35px;
+  font-weight: bold;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 350px);
+  gap: 30px;
+  justify-content: center;
+  align-items: center;
+}
+.grid .grid-box {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #ccc;
+  padding: 15px 0 100px 15px;
+  line-height: 30px;
+  border-radius: 20px;
+}
+.grid .grid-box h4 {
+  font-weight: bold;
+  padding: 10px 0 10px 0;
+}
+.grid .p2 {
+  color: #4a5568;
+  padding: 10px 0 10px 0;
+}
+.grid .a2 {
+  text-decoration: none;
+  color: #d4a017;
+}/*# sourceMappingURL=style.css.map */
