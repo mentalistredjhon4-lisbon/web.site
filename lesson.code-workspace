@@ -1,0 +1,31 @@
+{
+  "folders": [
+	{
+		"path": "../../../lesson"
+	},
+	{
+		"path": "../16"
+	},
+	{
+		"path": "../17"
+	},
+	{
+		"path": "../18-grid"
+	},
+	{
+		"path": "../19-css library"
+	},
+	{
+		"path": "../20-scss"
+	},
+	{
+		"path": "../../../lesson (6)"
+	},
+	{
+		"path": "."
+	}
+],
+  "settings": {
+    "liveServer.settings.multiRootWorkspaceName": "21-css"
+  }
+}
